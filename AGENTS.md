@@ -1,3 +1,23 @@
+# YouPipe · Fork workflow v1
+
+This section governs work on this fork. Existing project constraints still apply. Inherited examples, schedules and role descriptions do not authorize any action.
+
+Confirm the target Flutter project and separate static checks from a real Android test.
+
+1. Read README.md, STATUS.md and applicable project instructions. Verify the current branch, base commit, existing changes and open work. Coordinate overlaps before editing. Keep the upstream project separate.
+2. Turn the request into one usable outcome with acceptance criteria, environment, limits, one implementer, one review owner and one task branch. For precise tasks follow the specification. For creative tasks compare two options and build one. For review tasks deliver findings with evidence and make no edits.
+3. Within approved scope make reversible choices, test, correct and demonstrate. Preserve existing work. Stop at a permission boundary or blocking dependency. No secrets, private data, spending, force pushes, default branch changes, publication, upstream PRs, merges, deletions or permission changes without separate approval.
+4. Lead with the result and how to try it. Link the exact change, purpose, evidence, missing checks, local versus remote state and next decision in the task or STATUS.md. One writer updates the handoff at a milestone. The independent reviewer checks that revision without editing.
+5. On a model change repeat three fixed tasks against the same baseline. Vary one instruction, record quality, intervention and measured usage. Require clear benefit and owner approval before changing shared rules.
+
+Optional Claude Code check in a supported session:
+
+```text
+/goal Report the branch, verified baseline and one acceptance check using only public project documentation and git metadata. If unavailable, identify the gap and stop. No edits or external actions.
+```
+
+---
+
 # AGENTS.md
 
 YouPipe: a Flutter (Android) YouTube client. It copies the YouTube Android UI and uses our own branding (the cylinder-in-a-screen logo). It's the sibling of YouPipe Music (`D:\claude\YouPipe Music`, repo SanuSanal/YouPipe-Music), and reuses that app's approach:

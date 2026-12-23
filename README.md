@@ -178,3 +178,9 @@ If YouTube changes break browsing, re-record fixtures and refresh the client ver
 <br/>
 <sub>Made with ♥ for people who just want to watch</sub>
 </div>
+
+## Working in this fork
+
+[Project instructions](AGENTS.md) · [Claude Code](CLAUDE.md) · [Handoff](STATUS.md)
+
+Confirm the target Flutter project and separate static checks from a real Android test.
